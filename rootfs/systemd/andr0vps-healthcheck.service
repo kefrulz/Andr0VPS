@@ -1,0 +1,9 @@
+[Unit]
+Description=Andr0VPS validation sweep
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/andr0vps/scripts/healthcheck.sh
+

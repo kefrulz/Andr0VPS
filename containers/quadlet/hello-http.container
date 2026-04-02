@@ -1,0 +1,15 @@
+[Unit]
+Description=Hello HTTP container for Podman validation
+
+[Container]
+Image=docker.io/library/nginx:stable-alpine
+ContainerName=hello-http
+PublishPort=8080:80
+AutoUpdate=registry
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=multi-user.target default.target
+

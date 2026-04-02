@@ -1,0 +1,31 @@
+# Kernel configuration checklist for beyond0lte Linux-server bring-up.
+# Status values reflect the nearby upstream family reference where known:
+#   present   -> observed in samsung-beyond1lte family config
+#   missing   -> absent in that family config and worth adding
+#   unknown   -> not confirmed from the nearby reference
+
+[required][present] CONFIG_CGROUPS=y
+[required][present] CONFIG_MEMCG=y
+[required][present] CONFIG_CGROUP_PIDS=y
+[required][present] CONFIG_CGROUP_DEVICE=y
+[required][present] CONFIG_NAMESPACES=y
+[required][present] CONFIG_USER_NS=y
+[required][present] CONFIG_PID_NS=y
+[required][present] CONFIG_NET_NS=y
+[required][present] CONFIG_SECCOMP=y
+[required][present] CONFIG_BRIDGE=y
+[required][present] CONFIG_BRIDGE_NETFILTER=y
+[required][present] CONFIG_VETH=y
+[required][present] CONFIG_OVERLAY_FS=y
+[required][present] CONFIG_EXT4_FS=y
+[required][present] CONFIG_IP_NF_IPTABLES=y
+[required][present] CONFIG_IP6_NF_IPTABLES=y
+[recommended][present] CONFIG_F2FS_FS=y
+[recommended][present] CONFIG_VXLAN=y
+[recommended][missing] CONFIG_BLK_CGROUP=y
+[recommended][missing] CONFIG_BINFMT_MISC=y
+[recommended][missing] CONFIG_NF_TABLES=y
+[recommended][unknown] CONFIG_DM_THIN_PROVISIONING=y
+[recommended][unknown] CONFIG_MACVLAN=y
+[recommended][unknown] CONFIG_TUN=y
+

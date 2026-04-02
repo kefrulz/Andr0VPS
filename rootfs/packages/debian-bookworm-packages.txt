@@ -1,0 +1,25 @@
+# Boot-critical Debian userspace for first Linux bring-up.
+# Keep the initial rootfs small and reliable; containers are layered later.
+busybox-static
+systemd
+systemd-sysv
+dbus
+bash
+debian-archive-keyring
+ca-certificates
+curl
+openssh-server
+iproute2
+iputils-ping
+wpasupplicant
+nftables
+iptables
+ethtool
+e2fsprogs
+util-linux
+dosfstools
+rsync
+tmux
+procps
+less
+vim-tiny

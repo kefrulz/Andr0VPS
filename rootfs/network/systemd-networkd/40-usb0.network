@@ -1,0 +1,7 @@
+[Match]
+Name=usb0 rndis0 ncm0
+
+[Network]
+Address=192.168.53.2/24
+ConfigureWithoutCarrier=yes
+IPv6AcceptRA=no

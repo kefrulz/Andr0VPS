@@ -1,0 +1,13 @@
+[Unit]
+Description=Andr0VPS first-boot provisioning
+After=local-fs.target
+ConditionPathExists=!/var/lib/andr0vps/firstboot.done
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c '/opt/andr0vps/scripts/firstboot.sh && install -d /var/lib/andr0vps && touch /var/lib/andr0vps/firstboot.done'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+

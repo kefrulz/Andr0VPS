@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Andr0VPS validation sweep periodically
+
+[Timer]
+OnBootSec=5m
+OnUnitActiveSec=30m
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+

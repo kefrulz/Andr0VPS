@@ -1,0 +1,8 @@
+build/
+artifacts/
+.DS_Store
+*.tar.gz
+*.img
+*.img.tar
+*.zip
+*.log

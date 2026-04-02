@@ -1,0 +1,7 @@
+# Example internal-flash rootfs layout for beyond0lte.
+# Replace placeholder UUIDs/PARTUUIDs after the final partitioning plan is known.
+
+PARTUUID=<ROOTFS_PARTUUID>  /                  ext4  rw,relatime,errors=remount-ro  0 1
+tmpfs                      /tmp               tmpfs nosuid,nodev,size=256M          0 0
+tmpfs                      /run               tmpfs nosuid,nodev,size=128M          0 0
+

@@ -1,0 +1,5 @@
+# Optional dedicated container data mount.
+# Use this only after the base rootfs boots reliably.
+
+PARTUUID=<DOCKER_DATA_PARTUUID>  /var/lib/docker  ext4  rw,relatime  0 2
+
